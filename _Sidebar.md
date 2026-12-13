@@ -3,7 +3,7 @@
 
 ## 详细帮助文档
 ### [页面具体功能指南](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E9%A1%B5%E9%9D%A2%E5%8A%9F%E8%83%BD)
-### [数据文件夹具体内容指南](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E9%A1%B5%E9%9D%A2%E5%8A%9F%E8%83%BD)
+### [数据文件夹具体内容指南](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9)
 
 ## 晕字太长不看省流汇总
 ### [数据文件夹内有什么值得注意的？](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9#%E6%99%95%E5%AD%97%E5%A4%AA%E9%95%BF%E4%B8%8D%E7%9C%8B%E7%9C%81%E6%B5%81)
