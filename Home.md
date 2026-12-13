@@ -6,7 +6,7 @@
 数据存储**全部基于本地Excel表格（以及部分文件夹）**，网页提供了方便写入新记录的副本检索、方便查看的记录列表与一些统计功能。  
 简单来说，网页只负责写入和查看。
 
-表格内除了存入的导随数据，还有副本列表职业列表等资料库、副本名和职业名对应绰号等内容。详情见[这个](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9#dutiesxlsx)
+表格内除了存入的导随数据，还有副本列表职业列表等资料库、副本名和职业名对应绰号等内容。详情见[duties](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9#dutiesxlsx)
 
 表格内所有副本数据全部来自于最终幻想14灰机wiki，部分数据与部分灵感来源于泥潭我唯二能搜到的导随表格  
 https://bbs.nga.cn/read.php?tid=32676432  
