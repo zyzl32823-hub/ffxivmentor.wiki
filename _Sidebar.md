@@ -1,6 +1,5 @@
 # [使用方法&常见问题](https://github.com/zyzl32823-hub/ffxivmentor/wiki)
-数据文件夹下载[链接](https://wwbwt.lanzoup.com/itdXH4jr0tlg
-密码:azf7)
+数据文件夹下载[链接](https://wwbwt.lanzoup.com/itdXH4jr0tlg)密码：ff14
 
 ## 详细帮助文档
 ### [网站功能指南](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E7%BD%91%E7%AB%99%E5%8A%9F%E8%83%BD)
