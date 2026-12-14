@@ -26,7 +26,7 @@ https://bbs.nga.cn/read.php?tid=29412047
 
 网页提供了新增记录、查看记录、编辑记录以及数据统计等功能，详情见[页面功能](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E9%A1%B5%E9%9D%A2%E5%8A%9F%E8%83%BD)。  
 
-支持导入其他表格文件，如RouletteRecorder产生的data.csv。详情见[]()。  
+支持导入其他表格文件进本表格，如RouletteRecorder产生的data.csv。详情见[]()。  
 
 懒得看的可以参见每个页面的晕字省流汇总。  
 
