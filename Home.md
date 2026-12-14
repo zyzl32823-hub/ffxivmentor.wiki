@@ -1,5 +1,3 @@
-# 预警：本项目代码99.9%由免费版gpt写成，作者本人的代码技术十分甚至九分烂修不了石山代码，内置备份功能注意勤备份
-
 ## 说明
 本网页是一个**轻量级**导随记录网站。
 
@@ -38,3 +36,5 @@ https://bbs.nga.cn/read.php?tid=29412047
 * 保存失败：An operation that depends on state cached in an interface object was made but the state had changed since it was read from disk.  
 大概率是打开了数据库内Excel主表格没关闭。  
 
+# 免责（？）申明
+本项目代码99.9%由免费版gpt写成，作者本人的代码技术十分甚至九分烂。内置备份功能，注意勤备份
