@@ -13,7 +13,7 @@ https://bbs.nga.cn/read.php?tid=29412047
 
 ## 使用
 ### 壹
-下载[基础数据库文件](https://wwbwt.lanzoup.com/itdXH4jr0tlg)。  
+下载[基础数据库文件](https://wwbwt.lanzoup.com/itdXH4jr0tlg)。密码：ff14  
 解压文件，将文件夹放在合适的路径。最好放在好管理的地方。  
 文件夹内文件作用详见[数据文件夹](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9)。  
 
