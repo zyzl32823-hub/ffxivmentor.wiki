@@ -26,10 +26,15 @@ https://bbs.nga.cn/read.php?tid=29412047
 
 网页提供了新增记录、查看记录、编辑记录以及数据统计等功能，详情见[页面功能](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E9%A1%B5%E9%9D%A2%E5%8A%9F%E8%83%BD)。  
 
+懒得看的可以参见每个页面的晕字省流汇总。  
+
 ## 常见问题
-* 记录总数没变，但查看莫名其妙少了很多记录：  
-点击筛选按钮中的清除筛选。
+* 不小心漏记了一把怎么把新记录插进去？  
+[可以看看这个功能。](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%96%B0%E5%A2%9E%E5%AF%BC%E9%9A%8F%E8%AE%B0%E5%BD%95#%E6%8F%92%E5%85%A5%E5%AF%BC%E9%9A%8F%E8%AE%B0%E5%BD%95)
+
+* 记录总数没变，但查看的时候莫名其妙少了很多记录：  
+点击筛选按钮中的清除筛选。筛选会自动屏蔽空记录。  
 
 * 保存失败：An operation that depends on state cached in an interface object was made but the state had changed since it was read from disk.  
-大概率是打开了数据库内Excel主表格没关闭。
+大概率是打开了数据库内Excel主表格没关闭。  
 
