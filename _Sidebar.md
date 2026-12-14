@@ -6,6 +6,6 @@
 ### [数据文件夹具体内容指南](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9)
 
 ## 晕字太长不看省流汇总
-### [数据文件夹内有什么值得注意的？](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9)
-### [记录导随新数据相关功能和注意事项](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%96%B0%E5%A2%9E%E5%AF%BC%E9%9A%8F%E8%AE%B0%E5%BD%95)
-### [以往导随记录查看技巧](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E4%BB%A5%E5%BE%80%E7%9A%84%E5%AF%BC%E9%9A%8F%E8%AE%B0%E5%BD%95)
+### [自定义副本/职业绰号、自定义表情包、备份功能](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%95%B0%E6%8D%AE%E6%96%87%E4%BB%B6%E5%A4%B9)
+### [插入emoji/表情包/图片、批量保存、中途插入保存](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E6%96%B0%E5%A2%9E%E5%AF%BC%E9%9A%8F%E8%AE%B0%E5%BD%95)
+### [【以往导随记录】查看技巧](https://github.com/zyzl32823-hub/ffxivmentor/wiki/%E4%BB%A5%E5%BE%80%E7%9A%84%E5%AF%BC%E9%9A%8F%E8%AE%B0%E5%BD%95)
